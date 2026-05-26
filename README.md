@@ -1,5 +1,3 @@
-Here is a professional, high-quality project description for Aurum. You can use this for your GitHub repository's "Description" field, or copy and paste it directly into your README.md file!
-
 Aurum — Premium Social Network Prototype
 Aurum is a sleek, modern, and fully interactive social networking frontend application built entirely with HTML, CSS, and Vanilla JavaScript. It simulates a complete, real-time database environment using advanced browser localStorage architecture to provide a seamless multi-user experience without requiring an active backend server.
 
